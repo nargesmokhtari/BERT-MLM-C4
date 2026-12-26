@@ -48,6 +48,4 @@ Use a separate checkpoint directory for the full run. If memory is limited, redu
 
 - `tok_cache_bertatt/` contains packed training and validation arrays and their metadata. Set `PREBUILT_CACHE_DIR` to reuse compatible caches.
 - `logs_bertatt/train_log.jsonl` records training and validation metrics. Throughput counts selected target tokens. The reported `ppl` is the exponential of the capped masked-token loss. The three accuracy buckets use token ID ranges, without measuring corpus frequencies.
-- `checkpoints_bertatt/` keeps the latest checkpoint, saved every 25,000 steps and at the end of training. Rerunning the notebook resumes the model, optimizer, gradient scaler and step. Data-loader position and random number generator states are not restored. Only load checkpoints you trust.
-
-This repository contains training code. It includes no C4 data, pretrained weights or benchmark results.
+- `checkpoints_bertatt/` keeps the latest checkpoint, saved every 25,000 steps and at the end of training. Rerunning the notebook resumes the model, optimizer, gradient scaler and step. Data-loader position and random number generator states are not restored. 
